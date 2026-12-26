@@ -4,7 +4,7 @@
 
 ## 选一个版本
 
-|  | [安装版 MSI](https://github.com/pauli589/Qingyu/releases/download/v1.0.0/Qingyu-1.0.0-Windows-x64.msi) | [免安装版 EXE](https://github.com/pauli589/Qingyu/releases/download/v1.0.0/Qingyu-1.0.0-Windows-x64-Portable.exe) |
+|  | [安装版 MSI 1.0.1](https://github.com/pauli589/Qingyu/releases/download/v1.0.1/Qingyu-1.0.1-Windows-x64.msi) | [免安装版 EXE 1.0.1](https://github.com/pauli589/Qingyu/releases/download/v1.0.1/Qingyu-1.0.1-Windows-x64-Portable.exe) |
 | --- | --- | --- |
 | 如何使用 | 双击 MSI，按向导安装到当前用户 | 把 EXE 放在固定文件夹，双击启动 |
 | 下次从哪里打开 | 桌面或开始菜单的「晴屿清单」 | 双击该文件，也可自行建快捷方式 |
@@ -14,7 +14,9 @@
 
 请使用 64 位 Windows 10 或 11，需具备 .NET Framework 4.8 和 Microsoft Edge WebView2 运行时。如果启动时提示缺少 WebView2，可从 [微软 WebView2 页面](https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/) 获取常青版运行时。
 
-Windows 文件尚未做代码签名。遇到“未知发布者”提示，请核对下载来源和 [SHA-256 校验值](https://github.com/pauli589/Qingyu/releases/download/v1.0.0/SHA256SUMS.txt)。若文件与校验值不符，请勿运行。
+Windows 文件尚未做代码签名。遇到“未知发布者”提示，请核对下载来源和 [SHA-256 校验值](https://github.com/pauli589/Qingyu/releases/download/v1.0.1/SHA256SUMS.txt)。若文件与校验值不符，请勿运行。
+
+**从旧版升级**　先右击系统托盘里的晴屿图标，选择「退出晴屿清单」。安装版运行新版 MSI，免安装版直接打开新版 EXE。若曾为旧版 EXE 创建快捷方式，记得更新快捷方式。
 
 ## 第一次用置顶计时
 
@@ -36,6 +38,16 @@ Windows 文件尚未做代码签名。遇到“未知发布者”提示，请核
 - 点右上角的大小切换按钮可收成精简模式。点 × 只隐藏小窗，计时仍然继续。
 - 想找回小窗，在专注页点「悬浮窗」，或右击系统托盘中的晴屿图标。
 - 按默认设置，关闭主窗口会最小化到托盘。要彻底退出，请在托盘菜单中选择退出。
+
+## 长休息间隔
+
+从 Windows 1.0.1 起，可在「设置 → 专注」里调整**长休息间隔**。开启「专注结束后切换到休息计时」，填入 1 到 99 之间的整数，点击「保存设置」。
+
+例如设为 **2**，当天第 1 次专注结束后是短休息，第 2 次是长休息，第 3 次又是短休息。设为 1 则每次都是长休息。默认值为 4。
+
+![专注设置中将长休息间隔设为每 2 次专注](../images/long-break.png)
+
+每天重新计数。中途修改间隔会保留今天已完成的次数，也不会中断当前计时。下次专注结束时，主窗口和置顶悬浮窗都按新间隔切换。
 
 ## 结束后休息，还是继续专注
 

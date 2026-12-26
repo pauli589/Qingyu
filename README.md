@@ -7,21 +7,23 @@
 <p align="center">在电脑上用悬浮窗看倒计时，把手机横过来当一座桌钟。</p>
 <p align="center">任务清单 · 番茄专注 · 沉浸时钟 · 习惯打卡</p>
 
-## 下载 1.0.0
+## 下载
 
 点击下表中对应的文件即可下载。Windows 用户选一种方式就够了。
 
 | 设备 | 下载 | 使用说明 |
 | --- | --- | --- |
-| Android 8.0 及以上 | **[安卓安装包 APK](https://github.com/pauli589/Qingyu/releases/download/v1.0.0/Qingyu-1.0.0-Android.apk)** · 633 KB | [全屏时钟和画中画](docs/android.md) |
-| Windows 10 / 11 · 64 位 | **[桌面安装版 MSI](https://github.com/pauli589/Qingyu/releases/download/v1.0.0/Qingyu-1.0.0-Windows-x64.msi)** · 1.11 MB | [安装和悬浮计时](docs/windows.md) |
-| Windows 10 / 11 · 64 位 | **[桌面免安装版 EXE](https://github.com/pauli589/Qingyu/releases/download/v1.0.0/Qingyu-1.0.0-Windows-x64-Portable.exe)** · 1.50 MB | [直接运行和数据位置](docs/windows.md) |
+| Windows 10 / 11 · 64 位 | **[桌面安装版 MSI 1.0.1](https://github.com/pauli589/Qingyu/releases/download/v1.0.1/Qingyu-1.0.1-Windows-x64.msi)** · 1.11 MB | [安装和悬浮计时](docs/windows.md) |
+| Windows 10 / 11 · 64 位 | **[桌面免安装版 EXE 1.0.1](https://github.com/pauli589/Qingyu/releases/download/v1.0.1/Qingyu-1.0.1-Windows-x64-Portable.exe)** · 1.50 MB | [直接运行和数据位置](docs/windows.md) |
+| Android 8.0 及以上 | **[安卓安装包 APK 1.0.0](https://github.com/pauli589/Qingyu/releases/download/v1.0.0/Qingyu-1.0.0-Android.apk)** · 633 KB | [全屏时钟和画中画](docs/android.md) |
 
-[版本说明](https://github.com/pauli589/Qingyu/releases/tag/v1.0.0) · [文件校验值 SHA-256](https://github.com/pauli589/Qingyu/releases/download/v1.0.0/SHA256SUMS.txt) · [第一次使用](docs/getting-started.md)
+[桌面版更新说明](https://github.com/pauli589/Qingyu/releases/tag/v1.0.1) · [Windows 校验值](https://github.com/pauli589/Qingyu/releases/download/v1.0.1/SHA256SUMS.txt) · [安卓校验值](https://github.com/pauli589/Qingyu/releases/download/v1.0.0/SHA256SUMS.txt) · [第一次使用](docs/getting-started.md)
 
 安卓 APK 已签名。Windows 版需要 WebView2，尚未做代码签名，系统可能显示“未知发布者”。
 
 ## 在电脑上专注做一件事
+
+**Windows 1.0.1 新增长休息间隔设置。** 在「设置 → 专注 → 长休息间隔」填入 1 到 99 之间的整数，再点「保存设置」。默认每完成 4 次专注安排一次长休息。也可以[查看设置示例](docs/windows.md#长休息间隔)。
 
 打开「番茄专注」，点时间数字，输入 **1 到 180 分钟**。选好铃声后点「保存并开始」，倒计时就会悬浮在其他普通窗口上方。可以直接在小窗里暂停、继续或修改时长。
 
